@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <!-- Stylized optical ring cavity with a cloud of cold atoms -->
+  <defs>
+    <radialGradient id="cloud" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd27a" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#bf5700" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="360" fill="#333f48"/>
+  <polygon points="110,90 490,90 490,270 110,270" fill="none" stroke="#e8433a" stroke-width="4" opacity="0.85"/>
+  <polygon points="110,90 490,90 490,270 110,270" fill="none" stroke="#ff8a7a" stroke-width="10" opacity="0.15"/>
+  <g fill="#c9d1d6">
+    <rect x="86" y="66" width="12" height="48" transform="rotate(-45 92 90)"/>
+    <rect x="502" y="66" width="12" height="48" transform="rotate(45 508 90)"/>
+    <rect x="502" y="246" width="12" height="48" transform="rotate(-45 508 270)"/>
+    <rect x="86" y="246" width="12" height="48" transform="rotate(45 92 270)"/>
+  </g>
+  <ellipse cx="300" cy="90" rx="70" ry="36" fill="url(#cloud)"/>
+  <g fill="#fff">
+    <circle cx="280" cy="84" r="2.5"/><circle cx="300" cy="96" r="2.5"/><circle cx="318" cy="86" r="2.5"/>
+    <circle cx="292" cy="78" r="2"/><circle cx="310" cy="100" r="2"/><circle cx="270" cy="96" r="2"/><circle cx="328" cy="94" r="2"/>
+  </g>
+  <g stroke="#f8971f" stroke-width="3">
+    <line x1="300" y1="20" x2="300" y2="50"/><line x1="300" y1="130" x2="300" y2="160"/>
+  </g>
+  <text x="300" y="320" fill="#c9d1d6" font-family="system-ui, sans-serif" font-size="16" text-anchor="middle">laser-cooled Rb in an optical ring cavity</text>
+</svg>

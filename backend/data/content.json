@@ -1,0 +1,325 @@
+{
+  "contact": {
+    "address": "Department of Physics\nThe University of Texas at Austin\n2515 Speedway\nAustin, TX 78712",
+    "building": "Physics, Math & Astronomy Building (PMA), Room 14.308",
+    "email": "enc:dWRlLnNheGV0dS5uaXRzdWFAem51ay5sdWFw",
+    "joinText": "We are interested in motivated students who want hands-on experience with lasers, atomic vapor cells, laser cooling and optical cavities. UT Austin physics graduate students and undergraduates interested in AMO research are welcome to email Dr. Kunz with a short note about their background and interests.",
+    "joinTitle": "Interested? Join us!",
+    "mapLink": "https://maps.google.com/?q=Physics+Math+and+Astronomy+Building+University+of+Texas+at+Austin",
+    "officeHours": "",
+    "phone": ""
+  },
+  "internalLinks": [
+    {
+      "category": "Shared drives",
+      "id": "il1",
+      "label": "Lab Box folder",
+      "note": "Paste the Box shared-drive link here.",
+      "url": ""
+    },
+    {
+      "category": "Data",
+      "id": "il2",
+      "label": "Datasets",
+      "note": "Where raw and processed data live.",
+      "url": ""
+    },
+    {
+      "category": "How-to",
+      "id": "il3",
+      "label": "Lab procedures & safety",
+      "note": "Laser safety, onboarding, equipment notes.",
+      "url": ""
+    }
+  ],
+  "members": [
+    {
+      "bio": "Paul Kunz earned his Ph.D. in physics at the University of Colorado Boulder, working on laser-cooled atomic clocks. At the Army Research Laboratory he started experiments on Rydberg-vapor sensors and cold-atom quantum memories. In 2021 he founded the ARL South quantum research group at UT Austin, where he is an adjunct professor in the Center for Complex Quantum Systems.",
+      "email": "enc:dWRlLnNheGV0dS5uaXRzdWFAem51ay5sdWFw",
+      "group": "Principal Investigator",
+      "id": "m1",
+      "name": "Paul Kunz",
+      "photo": "/uploads/b0c2561c6da24a21b5d3c33cafe1c23d.png",
+      "role": "Adjunct Professor, Physics · Chief, Quantum Science & Technology Branch, DEVCOM ARL",
+      "title": "Dr.",
+      "website": "https://sites.utexas.edu/order/paul-kunz/"
+    },
+    {
+      "bio": "Dr. Nathan Nunley is a postdoctoral researcher and research scientist at GTS working in the Kunz group at ARL South. He received an undergraduate degree and masters from NM State in (insert year) working on 2D-materials and a PhD from UT in (insert year) under Dr. Elain Li for investigations using Sagnac Interferometry on quantum phases of matter. He now leads the efforts at UT on custom fabrication of vapor cells for quantum Sensing.  ",
+      "email": "enc:dWRlLnNheGV0dUB5ZWxudW5udA==",
+      "group": "Postdoctoral Researchers",
+      "id": "m2",
+      "name": "Nathan Nunley",
+      "photo": "/uploads/5364f48585e8498b87b9bccd59267dfe.png",
+      "role": "Research Scientist, ARL South",
+      "title": "Dr.",
+      "website": ""
+    },
+    {
+      "bio": "Noah Lindsell is a PhD candidate in the Kunz group at UT. After earning a Bachelors at Case Western in 2022, Noah came to UT and currently leads the investigations into entangled two-photon absorption in Rubidium at UT.",
+      "email": "enc:dWRlLnNheGV0dUBsbGVzZG5pbG4=",
+      "group": "Graduate Students",
+      "id": "m4",
+      "name": "Noah Lindsell",
+      "photo": "/uploads/0aa9d53359a5496b82661fdead0c5bfe.png",
+      "role": "Physics PhD Candidate",
+      "title": "",
+      "website": ""
+    },
+    {
+      "bio": "Jack Dickson is a PhD candidate in the Kunz group at UT. After receiving his Bachelors from UCLA in 2024, Jack came to UT and is currently working on using a collimated Rubidium Rydberg atom beam to do electric field sensing.",
+      "email": "enc:dWRlLnNheGV0dUBub3NrY2lka2Nhag==",
+      "group": "Graduate Students",
+      "id": "m5",
+      "name": "Jack Dickson",
+      "photo": "/uploads/7d723844da6649c4a86cb9af261c2a3e.png",
+      "role": "Physics PhD Candidate",
+      "title": "",
+      "website": ""
+    },
+    {
+      "bio": "Christian Sanchez is a graduate student in the Kunz group at UT. After receiving his Bachelors from NM State in 2025, Christian came to UT and is currently working on the entangled two-photon experiment.",
+      "email": "enc:dWRlLnNheGV0dUB6ZWhjbmFzLm5haXRzaXJoYw==",
+      "group": "Graduate Students",
+      "id": "kyyojn2l",
+      "name": "Christian Sanchez",
+      "photo": "/uploads/dc95c9d2d0b84f0f9797aefc3b513a38.png",
+      "role": "Physics Graduate Student",
+      "title": "",
+      "website": ""
+    },
+    {
+      "bio": "Placeholder. Replace with a real lab member from the admin page.",
+      "email": "",
+      "group": "Undergraduate Researchers",
+      "id": "m6",
+      "name": "[Undergraduate Name]",
+      "photo": "",
+      "role": "Undergraduate Researcher",
+      "title": "",
+      "website": ""
+    }
+  ],
+  "news": [
+    {
+      "body": "The ARL South team presented progress on converting microwave and terahertz fields to light with warm Rydberg atoms at the APS DAMOP meeting in Fort Worth.",
+      "date": "2024-06",
+      "id": "n1",
+      "title": "THz-to-optical conversion work presented at DAMOP 2024"
+    },
+    {
+      "body": "Dr. Kunz spoke at the UT Austin Physics colloquium on neutral-atom quantum science, the year ARL South launched at UT.",
+      "date": "2021-04-28",
+      "id": "n2",
+      "title": "Paul Kunz gives UT Physics colloquium"
+    },
+    {
+      "body": "Army researchers reported a Rydberg-atom sensor assessed across a very broad range of frequencies, published in the Journal of Physics B.",
+      "date": "2020-03-19",
+      "id": "n3",
+      "title": "Rydberg sensor spans the radio spectrum"
+    },
+    {
+      "body": "Army scientists demonstrated a quantum receiver using Rydberg atoms to detect communications signals, with data reception at the quantum limit.",
+      "date": "2018-09",
+      "id": "n4",
+      "title": "Quantum-limited atomic receiver published in PRL"
+    }
+  ],
+  "partners": [
+    {
+      "id": "pa1",
+      "inFooter": true,
+      "logo": "",
+      "name": "Center for Complex Quantum Systems (CQS)",
+      "onConnections": true,
+      "url": "https://cqs.utexas.edu/"
+    },
+    {
+      "id": "pa2",
+      "inFooter": true,
+      "logo": "",
+      "name": "CNS",
+      "onConnections": true,
+      "url": ""
+    },
+    {
+      "id": "pa3",
+      "inFooter": false,
+      "logo": "",
+      "name": "Texas Quantum Initiative (TQI)",
+      "onConnections": true,
+      "url": ""
+    },
+    {
+      "id": "pa4",
+      "inFooter": false,
+      "logo": "",
+      "name": "DEVCOM Army Research Laboratory",
+      "onConnections": true,
+      "url": "https://arl.devcom.army.mil/"
+    },
+    {
+      "id": "pa5",
+      "inFooter": false,
+      "logo": "",
+      "name": "rydiqule",
+      "onConnections": true,
+      "url": "https://github.com/QTC-UMD/rydiqule"
+    },
+    {
+      "id": "pa6",
+      "inFooter": false,
+      "logo": "",
+      "name": "COMSOL Multiphysics",
+      "onConnections": true,
+      "url": "https://www.comsol.com/"
+    }
+  ],
+  "publications": [
+    {
+      "area": "r1",
+      "authors": "J Glick, J Dickson, J Wood, P Kunz",
+      "id": "vxlfkb8o",
+      "link": "https://doi.org/10.1103/69rr-cf77",
+      "thumbnail": "",
+      "title": "Low-frequency electric field sensing with a Rydberg beam",
+      "venue": "Physical Review A",
+      "year": "2026"
+    },
+    {
+      "area": "r1",
+      "authors": "P. Kunz, T. N. Nunley, J. Bingaman, et al.",
+      "id": "p6",
+      "link": "https://meetings.aps.org/Meeting/DAMOP24/Session/K00.81",
+      "thumbnail": "",
+      "title": "Warm Rydberg atoms for conversion of Terahertz and Gigahertz to optical fields (conference abstract)",
+      "venue": "APS DAMOP Meeting, Fort Worth, TX",
+      "year": "2024"
+    },
+    {
+      "area": "r1",
+      "authors": "D. H. Meyer, P. D. Kunz, K. C. Cox",
+      "id": "p5",
+      "link": "",
+      "thumbnail": "",
+      "title": "Waveguide-Coupled Rydberg Spectrum Analyzer from 0 to 20 GHz",
+      "venue": "Physical Review Applied",
+      "year": "2021"
+    },
+    {
+      "area": "r1",
+      "authors": "D. H. Meyer, Z. A. Castillo, K. C. Cox, P. D. Kunz",
+      "id": "p4",
+      "link": "https://doi.org/10.1088/1361-6455/ab6051",
+      "thumbnail": "",
+      "title": "Assessment of Rydberg atoms for wideband electric field sensing",
+      "venue": "Journal of Physics B: Atomic, Molecular and Optical Physics 53, 034001",
+      "year": "2020"
+    },
+    {
+      "area": "",
+      "authors": "P. D. Kunz, S. Santra, D. H. Meyer, Z. A. Castillo, V. S. Malinovsky, K. C. Cox",
+      "id": "p3",
+      "link": "https://arxiv.org/abs/1903.02625",
+      "thumbnail": "",
+      "title": "Spatial Multiplexing in a Cavity-Enhanced Quantum Memory",
+      "venue": "arXiv:1903.02625",
+      "year": "2019"
+    },
+    {
+      "area": "",
+      "authors": "K. C. Cox, D. H. Meyer, F. K. Fatemi, P. D. Kunz",
+      "id": "p2",
+      "link": "https://doi.org/10.1103/PhysRevLett.121.110502",
+      "thumbnail": "",
+      "title": "Quantum-Limited Atomic Receiver in the Electrically Small Regime",
+      "venue": "Physical Review Letters 121, 110502",
+      "year": "2018"
+    },
+    {
+      "area": "r1",
+      "authors": "D. H. Meyer, K. C. Cox, F. K. Fatemi, P. D. Kunz",
+      "id": "p1",
+      "link": "https://arxiv.org/abs/1803.03545",
+      "thumbnail": "",
+      "title": "Digital communication with Rydberg atoms and amplitude-modulated microwave fields",
+      "venue": "Applied Physics Letters 112, 211108",
+      "year": "2018"
+    }
+  ],
+  "research": [
+    {
+      "details": "Quantum sensing with warm atoms often requires a contained high purity vapor of the element. These vapor cells made of glass or sapphire are commercially available, but only in limited geometries. We are investigating different methods of creating these vapor cells so as to fit unique experimental parameters. ( I feel here like Nate was saying that maybe we don't mention HOPG so what else should I say?)\n\nBeyond just making cells by themselves, it is also of great interest to connect these atomic vapor cells to photonic chip scale devices. We are also investigating how best we can attach an atomic vapor cell and read out signal on a photonic integrated chip (PIC) platform.\n\n ",
+      "hasPage": false,
+      "id": "r3",
+      "image": "/shared/img/research-waves.svg",
+      "pageIntro": "",
+      "shortTitle": "Vapor Cells",
+      "summary": "Custom fabrication of atomic vapor cells to optimally fit unique experimental parameters.",
+      "title": "Custom Vapor Cells"
+    },
+    {
+      "details": "Two-photon absorption is a widely used process in the field of spectroscopy for applications in the medical field, 2D-material investigations, and 3D microfabrication processes. There has been much debate in the literature about the advantage that could come with using pairs of entangled photons rather than classical two-photon absorption, but no conclusive experimental evidence has shown any such advantage.\n\nWe are leveraging the large two-photon cross section in rubidium to observe this so called quantum advantage with entangled photon pairs. We have in the process created the most sensitive two-photon spectroscopy setup and shown the quadratic and linear scaling of the absorption in classical and entangled light pairs respectively.",
+      "hasPage": false,
+      "id": "r2",
+      "image": "/shared/img/ring-cavity.svg",
+      "pageIntro": "",
+      "shortTitle": "ETPA",
+      "summary": "Tests of quantum mechanics and the \"advantage\" to two photon absorption through entanglement.",
+      "title": "Entangled Two-Photon Absorption"
+    },
+    {
+      "details": "Rydberg atoms are atoms with a valence electron excited far from the nucleus, which makes them extraordinarily sensitive to electric fields. In the lab, we can do numerous read-out schemes to pick up signals from these atoms. Our collimated rubidium beam experiment utilizes the relatively low ionization field strengths of Rydberg atoms to do ionization detection as a readout method. With this we have already shown state of the art sensitivity in the Extremely Low Frequency (ELF) regime, and are working towards showing its great sensitivity in the RF/high frequency regime. \n\nWe also can using this method do state-selective ionization (SSI) to directly readout coherent populations of our atomic states. We have shown this to be very sensitive all the way up to the Terahertz regime, a region in the electromagnetic spectrum which has been historically hard to measure.\n\n",
+      "hasPage": true,
+      "id": "r1",
+      "image": "/shared/img/rydberg-atom.svg",
+      "pageIntro": "Every radio, radar and wireless link depends on measuring electric fields. Conventional antennas do this well, but their response depends on their size and shape, and they have to be calibrated against other instruments. Atoms offer a different route: every rubidium atom is identical, and its response to a field is set by constants of nature. An atom-based sensor is therefore self-calibrated and traceable to the SI by construction.\n\nRydberg atoms, whose outermost electron sits far from the nucleus, are the most field-sensitive atoms there are. Our group develops Rydberg sensors that span from nearly DC to the terahertz range, and asks how close to fundamental quantum limits they can operate.",
+      "shortTitle": "Quantum Sensing",
+      "summary": "Using highly excited atoms as broadband, quantum-limited radio receivers.",
+      "title": "Rydberg Atom Electric Field Sensing"
+    }
+  ],
+  "researchSections": [
+    {
+      "area": "r1",
+      "body": "Our collimated rubidium beam uses the low ionization threshold of Rydberg atoms as a readout: instead of detecting light, we count the ions produced when a field pushes atoms over the edge. With this approach we have shown state-of-the-art sensitivity in the extremely low frequency (ELF) regime, and we are now extending it to RF and higher frequencies.",
+      "heading": "Rydberg atom beam: ionization readout",
+      "id": "rs1",
+      "image": "/shared/img/rydberg-atom.svg",
+      "lead": "Jack Dickson, Paul Kunz"
+    },
+    {
+      "area": "r1",
+      "body": "Using state-selective ionization (SSI), we read out the coherent populations of our atomic states directly. We have shown this to be highly sensitive all the way up to the terahertz regime, a part of the spectrum that has historically been hard to measure.",
+      "heading": "State-selective ionization up to the terahertz",
+      "id": "rs2",
+      "image": "/shared/img/research-waves.svg",
+      "lead": ""
+    },
+    {
+      "area": "r1",
+      "body": "Draft: add a paragraph on the warm vapor cell EIT experiments (what is measured, what is new, and who leads it).",
+      "heading": "Warm-vapor Rydberg EIT",
+      "id": "rs3",
+      "image": "/shared/img/research-lattice.svg",
+      "lead": ""
+    }
+  ],
+  "site": {
+    "about": "The Kunz Lab is an atomic, molecular and optical (AMO) physics group in the Center for Complex Quantum Systems at The University of Texas at Austin, led by Adjunct Professor Paul Kunz. The group is home to ARL South, the Austin-based quantum research team of the DEVCOM Army Research Laboratory, which Dr. Kunz founded at UT in 2021.\n\nOur lab is currently involved in a number of different projects related to quantum sensing. One effort is to use Rydberg atoms, or atoms with a highly excited valence electron, as broadband, sensitive SI tracible electric field sensors. Another effort is to learn how to custom fabricate vapor cells for atoms to optimize experimental parameters when doing sensing.\n\nOur lab is also involved in atomic precision measurement experiments, looking at the minimum sensitivity achievable by Rydberg sensors in the low frequency regime and the high frequency or Terahertz regime. We are also investigating the entangled two-photon absorption in rubidium to settle a highly debated topic about quantum enhancement at low power. ",
+    "aboutTitle": "About the Lab",
+    "arlLogo": "",
+    "department": "Center for Complex Quantum Systems, Department of Physics",
+    "featureNews": false,
+    "footerText": "Preview site. Content is still being written.",
+    "heroImage": "/shared/img/tower.svg",
+    "heroStyle": "beam",
+    "heroText": "We are an experimental AMO lab focused on fundamental research into quantum sensing. Current efforts involve electric field sensing with Rydberg beams, Rydberg EIT schemes with warm vapor cells, vapor cell production for integrated photonics applications, and investigations into entangled photon absorption.\n",
+    "heroTitle": "Quantum Sensing at UT",
+    "labName": "Kunz Lab",
+    "tagline": "AMO physics at UT Austin",
+    "university": "The University of Texas at Austin",
+    "utLogo": ""
+  }
+}

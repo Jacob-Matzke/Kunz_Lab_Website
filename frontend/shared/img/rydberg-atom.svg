@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <!-- Stylized Rydberg atom: small core, one electron on a huge orbit, incoming RF wave -->
+  <defs>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd27a"/>
+      <stop offset="1" stop-color="#bf5700"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="360" fill="#333f48"/>
+  <path d="M0 300 Q25 270 50 300 T100 300 T150 300 T200 300 T250 300 T300 300 T350 300 T400 300 T450 300 T500 300 T550 300 T600 300" fill="none" stroke="#ffd600" stroke-width="2" opacity="0.5"/>
+  <g fill="none" stroke="#f8971f" stroke-width="1.2" opacity="0.35">
+    <ellipse cx="300" cy="170" rx="40" ry="22"/>
+    <ellipse cx="300" cy="170" rx="80" ry="45"/>
+    <ellipse cx="300" cy="170" rx="140" ry="80"/>
+  </g>
+  <ellipse cx="300" cy="170" rx="230" ry="125" fill="none" stroke="#bf5700" stroke-width="3" stroke-dasharray="10 6"/>
+  <circle cx="300" cy="170" r="20" fill="url(#core)"/>
+  <circle cx="512" cy="122" r="11" fill="#fff"/>
+  <circle cx="512" cy="122" r="22" fill="#fff" opacity="0.15"/>
+  <text x="300" y="345" fill="#c9d1d6" font-family="system-ui, sans-serif" font-size="16" text-anchor="middle">n ≫ 1</text>
+</svg>

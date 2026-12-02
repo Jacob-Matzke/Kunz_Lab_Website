@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Lab Admin</title>
+  <link rel="stylesheet" href="../shared/editor.css">
+</head>
+<body class="admin">
+  <header class="admin-header">
+    <h1>Lab Website Admin</h1>
+    <span class="spacer"></span>
+    <span id="who"></span>
+    <a href="../">← Back to site</a>
+    <button id="logout" class="ed-btn small ghost" type="button" hidden>Log out</button>
+  </header>
+  <main class="admin-main" id="admin-root"><p>Loading…</p></main>
+
+  <script>window.LAB_BASE = "../";</script>
+  <script src="../js/render.js"></script>
+  <script src="../shared/editor.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

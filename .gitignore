@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+.venv/
+venv/
+
+# Secrets and per-machine data (content.json and uploads ARE committed so edits are versioned)
+backend/data/auth.json
+backend/data/.secret_key
+backend/data/backups/
+backend/data/*.tmp
+
+# Static build output
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
