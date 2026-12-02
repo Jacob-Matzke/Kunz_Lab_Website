@@ -130,34 +130,38 @@
     {
       "id": "pa1",
       "inFooter": true,
-      "logo": "",
+      "logo": "/shared/img/logos/cqs.png",
       "name": "Center for Complex Quantum Systems (CQS)",
       "onConnections": true,
-      "url": "https://cqs.utexas.edu/"
+      "url": "https://cqs.utexas.edu/",
+      "logoDark": "/shared/img/logos/cqs-white.png"
     },
     {
       "id": "pa2",
       "inFooter": true,
-      "logo": "",
-      "name": "CNS",
+      "logo": "/shared/img/logos/cns.png",
+      "name": "College of Natural Sciences (CNS)",
       "onConnections": true,
-      "url": ""
+      "url": "https://cns.utexas.edu/",
+      "logoDark": "/shared/img/logos/cns-white.png"
     },
     {
       "id": "pa3",
       "inFooter": false,
-      "logo": "",
-      "name": "Texas Quantum Initiative (TQI)",
+      "logo": "/shared/img/logos/tqi.png",
+      "name": "Texas Quantum Institute (TQI)",
       "onConnections": true,
-      "url": ""
+      "url": "",
+      "logoDark": "/shared/img/logos/tqi-white.png"
     },
     {
       "id": "pa4",
       "inFooter": false,
-      "logo": "",
+      "logo": "/shared/img/logos/arl.png",
       "name": "DEVCOM Army Research Laboratory",
       "onConnections": true,
-      "url": "https://arl.devcom.army.mil/"
+      "url": "https://arl.devcom.army.mil/",
+      "logoDark": "/shared/img/logos/arl-white.png"
     },
     {
       "id": "pa5",
@@ -165,7 +169,8 @@
       "logo": "",
       "name": "rydiqule",
       "onConnections": true,
-      "url": "https://github.com/QTC-UMD/rydiqule"
+      "url": "https://github.com/QTC-UMD/rydiqule",
+      "logoDark": ""
     },
     {
       "id": "pa6",
@@ -173,7 +178,8 @@
       "logo": "",
       "name": "COMSOL Multiphysics",
       "onConnections": true,
-      "url": "https://www.comsol.com/"
+      "url": "https://www.comsol.com/",
+      "logoDark": ""
     }
   ],
   "publications": [
@@ -309,7 +315,7 @@
   "site": {
     "about": "The Kunz Lab is an atomic, molecular and optical (AMO) physics group in the Center for Complex Quantum Systems at The University of Texas at Austin, led by Adjunct Professor Paul Kunz. The group is home to ARL South, the Austin-based quantum research team of the DEVCOM Army Research Laboratory, which Dr. Kunz founded at UT in 2021.\n\nOur lab is currently involved in a number of different projects related to quantum sensing. One effort is to use Rydberg atoms, or atoms with a highly excited valence electron, as broadband, sensitive SI tracible electric field sensors. Another effort is to learn how to custom fabricate vapor cells for atoms to optimize experimental parameters when doing sensing.\n\nOur lab is also involved in atomic precision measurement experiments, looking at the minimum sensitivity achievable by Rydberg sensors in the low frequency regime and the high frequency or Terahertz regime. We are also investigating the entangled two-photon absorption in rubidium to settle a highly debated topic about quantum enhancement at low power. ",
     "aboutTitle": "About the Lab",
-    "arlLogo": "",
+    "arlLogo": "/shared/img/logos/arl.png",
     "department": "Center for Complex Quantum Systems, Department of Physics",
     "featureNews": false,
     "footerText": "Preview site. Content is still being written.",
@@ -320,6 +326,8 @@
     "labName": "Kunz Lab",
     "tagline": "AMO physics at UT Austin",
     "university": "The University of Texas at Austin",
-    "utLogo": ""
+    "utLogo": "/shared/img/logos/ut-texas.png",
+    "utLogoDark": "",
+    "arlLogoDark": "/shared/img/logos/arl-white.png"
   }
 }

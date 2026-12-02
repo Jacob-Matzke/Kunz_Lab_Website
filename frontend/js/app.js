@@ -54,6 +54,15 @@
   const head = (title, kicker, extra) => el('header', { class: 'section-head' },
     kicker ? el('span', { class: 'kicker' }, kicker) : null, el('h2', {}, title), extra || null);
 
+  // Pick the light-on-dark version of a logo when it sits on a dark background.
+  // Studio uploads (overrides) replace both versions.
+  function logoSrc(overrideKey, obj, key, onDark) {
+    if (state.overrides[overrideKey]) return R.url(state.overrides[overrideKey]);
+    return R.url((onDark && obj[key + 'Dark']) || obj[key]);
+  }
+  const heroIsDark = () => state.view.theme !== 'minimal' || state.view.hero === 'image';
+  const pageIsDark = () => state.view.theme === 'narrative';
+
   function logoBadge(src, text) {
     return src ? el('img', { class: 'logo-img', src, alt: text }) : el('span', { class: 'logo-text' }, text);
   }
@@ -110,7 +119,9 @@
           el('a', { class: 'btn btn-primary', href: '#/research' }, 'Explore our research'),
           el('a', { class: 'btn btn-ghost', href: '#join' }, 'Interested? Join us!')))),
       v.logos === 'corner' ? el('div', { class: 'hero-logos' },
-        logoBadge(img('utLogo', s.utLogo), 'UT Austin'), logoBadge(img('arlLogo', s.arlLogo), 'DEVCOM ARL')) : null);
+        logoBadge(logoSrc('utLogo', s, 'utLogo', heroIsDark()), 'The University of Texas at Austin'),
+        el('span', { class: 'logo-sep', 'aria-hidden': 'true' }),
+        logoBadge(logoSrc('arlLogo', s, 'arlLogo', heroIsDark()), 'DEVCOM Army Research Laboratory')) : null);
     if (canvas) requestAnimationFrame(() => { state.stopHero = window.LabHero.start(canvas, v.hero); });
     return sec;
   }
@@ -294,11 +305,14 @@
   }
 
   // ---------- connections / news ----------
-  function partnerTile(p) {
-    const logo = img('partner:' + p.id, p.logo);
+  function partnerTile(p, onDark) {
+    const logo = logoSrc('partner:' + p.id, p, 'logo', onDark);
     const link = R.url(p.url);
-    const inner = [logo ? el('img', { src: logo, alt: '' }) : el('span', { class: 'partner-mono' }, R.initials(p.name.replace(/\(.*\)/, ''))), el('span', {}, p.name)];
-    return link ? el('a', { class: 'partner', href: link, target: '_blank', rel: 'noopener' }, inner) : el('div', { class: 'partner' }, inner);
+    // A full wordmark already names the partner, so show just the logo.
+    const inner = logo ? el('img', { src: logo, alt: p.name, loading: 'lazy' })
+      : [el('span', { class: 'partner-mono' }, R.initials(p.name.replace(/\(.*\)/, ''))), el('span', {}, p.name)];
+    const cls = 'partner' + (logo ? ' has-logo' : '');
+    return link ? el('a', { class: cls, href: link, target: '_blank', rel: 'noopener', title: p.name }, inner) : el('div', { class: cls, title: p.name }, inner);
   }
 
   function pageConnections() {
@@ -309,7 +323,7 @@
       band('', head('Latest news', 'What’s new'), el('div', { class: 'news-list' }, news.map((n) =>
         el('article', { class: 'news-item' }, el('time', { datetime: n.date }, R.fmtDate(n.date)), el('h3', {}, n.title), R.paras(n.body))))),
       band('tint', head('Partners, centers & tools', 'Connections'),
-        el('div', { class: 'partners' }, (state.content.partners || []).filter((p) => p.onConnections).map(partnerTile))),
+        el('div', { class: 'partners' }, (state.content.partners || []).filter((p) => p.onConnections).map((p) => partnerTile(p, pageIsDark())))),
     ];
   }
 
@@ -353,7 +367,7 @@
         el('div', {}, [s.department, s.university].filter(Boolean).join(', ')),
         k.building ? el('div', {}, k.building) : null,
         R.emailLink(k.email)),
-      el('div', { class: 'footer-partners' }, (state.content.partners || []).filter((p) => p.inFooter).map(partnerTile)),
+      el('div', { class: 'footer-partners' }, (state.content.partners || []).filter((p) => p.inFooter).map((p) => partnerTile(p, true))),
       el('div', { class: 'footer-note' }, '© ' + new Date().getFullYear() + ' ' + s.labName,
         s.footerText ? el('div', {}, s.footerText) : null,
         el('div', {}, el('a', { href: '#/internal' }, 'Lab members'))))));

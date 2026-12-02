@@ -12,8 +12,10 @@
     "university": "The University of Texas at Austin",
     "featureNews": false,
     "heroStyle": "beam",
-    "utLogo": "",
-    "arlLogo": ""
+    "utLogo": "/shared/img/logos/ut-texas.png",
+    "arlLogo": "/shared/img/logos/arl.png",
+    "utLogoDark": "",
+    "arlLogoDark": "/shared/img/logos/arl-white.png"
   },
   "research": [
     {
@@ -243,34 +245,38 @@
     {
       "id": "pa1",
       "name": "Center for Complex Quantum Systems (CQS)",
-      "logo": "",
+      "logo": "/shared/img/logos/cqs.png",
       "url": "https://cqs.utexas.edu/",
       "inFooter": true,
-      "onConnections": true
+      "onConnections": true,
+      "logoDark": "/shared/img/logos/cqs-white.png"
     },
     {
       "id": "pa2",
-      "name": "CNS",
-      "logo": "",
-      "url": "",
+      "name": "College of Natural Sciences (CNS)",
+      "logo": "/shared/img/logos/cns.png",
+      "url": "https://cns.utexas.edu/",
       "inFooter": true,
-      "onConnections": true
+      "onConnections": true,
+      "logoDark": "/shared/img/logos/cns-white.png"
     },
     {
       "id": "pa3",
-      "name": "Texas Quantum Initiative (TQI)",
-      "logo": "",
+      "name": "Texas Quantum Institute (TQI)",
+      "logo": "/shared/img/logos/tqi.png",
       "url": "",
       "inFooter": false,
-      "onConnections": true
+      "onConnections": true,
+      "logoDark": "/shared/img/logos/tqi-white.png"
     },
     {
       "id": "pa4",
       "name": "DEVCOM Army Research Laboratory",
-      "logo": "",
+      "logo": "/shared/img/logos/arl.png",
       "url": "https://arl.devcom.army.mil/",
       "inFooter": false,
-      "onConnections": true
+      "onConnections": true,
+      "logoDark": "/shared/img/logos/arl-white.png"
     },
     {
       "id": "pa5",
@@ -278,7 +284,8 @@
       "logo": "",
       "url": "https://github.com/QTC-UMD/rydiqule",
       "inFooter": false,
-      "onConnections": true
+      "onConnections": true,
+      "logoDark": ""
     },
     {
       "id": "pa6",
@@ -286,7 +293,8 @@
       "logo": "",
       "url": "https://www.comsol.com/",
       "inFooter": false,
-      "onConnections": true
+      "onConnections": true,
+      "logoDark": ""
     }
   ],
   "contact": {
