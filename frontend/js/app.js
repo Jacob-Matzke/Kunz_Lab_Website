@@ -90,8 +90,9 @@
     const toggle = el('button', { class: 'nav-toggle', type: 'button', 'aria-label': 'Menu', 'aria-expanded': 'false',
       onclick: () => { const o = nav.classList.toggle('open'); toggle.setAttribute('aria-expanded', String(o)); } }, '☰');
     nav.append(el('div', { class: 'wrap nav-row' },
-      el('a', { class: 'brand', href: '#/' }, el('span', { class: 'dot' }), s.labName || 'Lab',
-        s.tagline ? el('small', {}, s.tagline) : null),
+      el('a', { class: 'brand', href: '#/' }, el('span', { class: 'dot', 'aria-hidden': 'true' }),
+        el('span', { class: 'brand-text' }, el('span', { class: 'brand-name' }, s.labName || 'Lab'),
+          s.tagline ? el('small', {}, s.tagline) : null)),
       toggle,
       el('nav', { class: 'nav-links', 'aria-label': 'Main' }, links)));
     nav.addEventListener('click', (e) => { if (e.target.closest('a')) nav.classList.remove('open'); });
@@ -245,12 +246,17 @@
   }
 
   // ---------- people ----------
-  function memberCard(m, compact) {
+  // Singular labels for the small group tag on cards in the flowing grid.
+  const GROUP_TAG = { 'Principal Investigator': 'Principal Investigator', 'Postdoctoral Researchers': 'Postdoc',
+    'Graduate Students': 'Graduate Student', 'Undergraduate Researchers': 'Undergraduate', Staff: 'Staff' };
+
+  function memberCard(m, compact, tag) {
     const web = R.url(m.website);
     const mail = R.emailLink(m.email, 'Email');
     return el('article', { class: 'member' + (compact ? ' compact' : '') },
       R.avatar(m),
       el('div', { class: 'member-body' },
+        tag ? el('span', { class: 'group-tag' }, tag) : null,
         el('h3', {}, R.fullName(m)),
         m.role ? el('p', { class: 'role' }, m.role) : null,
         !compact && m.bio ? el('p', { class: 'bio' }, m.bio) : null,
@@ -280,6 +286,15 @@
         el('div', { class: 'tree-root' }, pi.map((m) => memberCard(m))),
         el('div', { class: 'tree-branches', style: { '--n': branches.length } }, branches.map(([k, list]) =>
           el('div', { class: 'tree-branch' }, el('h3', { class: 'branch-label' }, k), list.map((m) => memberCard(m))))));
+    } else if (layout === 'grid') {
+      // One continuous grid (no per-group rows), so small groups don't leave empty space.
+      // Each card carries a small group tag; the PI card is wider.
+      body = el('div', { class: 'people-flow' },
+        [...g.entries()].filter(([k]) => k !== 'Past Members').flatMap(([k, list]) => list.map((m) => {
+          const card = memberCard(m, false, GROUP_TAG[k] || k);
+          if (k === 'Principal Investigator') card.classList.add('feature');
+          return card;
+        })));
     } else {
       body = [...g.entries()].filter(([k, l]) => l.length && k !== 'Past Members').map(([k, list]) =>
         el('div', { class: 'people-group' }, el('h3', { class: 'group-label' }, k),
