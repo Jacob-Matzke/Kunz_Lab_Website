@@ -143,10 +143,11 @@
       extraTabs: [accountTab, backupsTab],
       toolbarExtras: [
         el('span', { class: 'ed-help', style: 'margin:0' }, 'Preview:'),
+        el('a', { class: 'ed-btn ghost small', href: '../?view=rydberg', target: '_blank' }, 'Rydberg ↗'),
+        el('a', { class: 'ed-btn ghost small', href: '../?view=field', target: '_blank' }, 'Field ↗'),
         el('a', { class: 'ed-btn ghost small', href: '../?view=modern', target: '_blank' }, 'Modern ↗'),
         el('a', { class: 'ed-btn ghost small', href: '../?view=narrative', target: '_blank' }, 'Narrative ↗'),
         el('a', { class: 'ed-btn ghost small', href: '../?view=minimal', target: '_blank' }, 'Minimal ↗'),
-        el('a', { class: 'ed-btn ghost small', href: '../?view=studio', target: '_blank' }, 'Studio ↗'),
       ],
     });
   }

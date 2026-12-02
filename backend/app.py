@@ -344,6 +344,9 @@ def security_headers(resp):
     resp.headers.setdefault("Referrer-Policy", "same-origin")
     if request.path.startswith("/admin"):
         resp.headers["X-Frame-Options"] = "DENY"
+    # Site files: let browsers cache, but always revalidate, so edits show up on reload.
+    if not request.path.startswith(("/api/", "/uploads/")):
+        resp.headers["Cache-Control"] = "no-cache"
     return resp
 
 
@@ -387,7 +390,7 @@ if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
     url = f"http://127.0.0.1:{port}/"
     print(f"\n  Kunz Lab website running at {url}")
-    print(f"  Admin editor:  {url}admin/   (Studio mixer: {url}?view=studio)")
+    print(f"  Admin editor:  {url}admin/   (views: add ?view=rydberg, field, modern, narrative or minimal)")
     print("  Close this window or press Ctrl+C to stop.\n")
     if os.environ.get("NO_BROWSER") != "1":
         threading.Timer(1.0, lambda: webbrowser.open(url)).start()

@@ -21,14 +21,15 @@ If you don't have Python, get it from https://www.python.org/downloads/. On Wind
 
 ## Views
 
-The site has the same content in several looks. Use the switcher at the bottom left, or add `?view=` to the address:
+The site has the same content in several looks. Use the **Preview view** switcher at the bottom left, or add `?view=` to the address:
 
 | View | Look |
 |---|---|
-| `?view=modern` | Light, Inter type, orange accent, atomic-beam hero, research cards side by side, people as a tree |
-| `?view=narrative` | Dark and editorial: serif headings, swirling-atoms hero, large alternating research cards, people grid |
-| `?view=minimal` | Off-white and technical: Space Grotesk type, orbit hero, stacked research cards, people as list rows |
-| `?view=studio` | **Studio**: a side panel to mix any option from any view (theme, font, accent color, hero, layouts, spacing) and upload your own images. Saved in your browser only. *Copy settings* lets you share a combination. |
+| `?view=rydberg` **(default)** | Deep navy, serif headings. The hero is a still diagram of cesium three-photon Rydberg excitation (6S₁/₂ → 6P₃/₂ → 7S₁/₂ → 41P₃/₂ at 852 / 1470 / 782 nm), drawn from real level energies, with a lens magnifying the levels around n = 41 |
+| `?view=field` | UT charcoal hero with still electric-field lines between charges; clean light pages, stacked research cards, people grid |
+| `?view=modern` | Light, Inter type, animated atomic-beam hero, research cards side by side, people as a tree |
+| `?view=narrative` | Dark and editorial, animated swirling-atoms hero, large alternating research cards, people grid |
+| `?view=minimal` | Off-white and technical, Space Grotesk type, animated orbit hero, stacked research cards, people as list rows |
 
 The default view is set in the admin under *Site & Home Page → Default view*.
 
@@ -59,7 +60,7 @@ Everything is edited in the admin: text, people, photos, research areas and thei
 
 ```
 backend/        Flask app (app.py), content (data/), uploaded images (uploads/)
-frontend/       The site: index.html, css/, js/ (app, hero animation, studio), admin/, shared/
+frontend/       The site: index.html, css/, js/ (app, hero graphics), admin/, shared/
 tools/          build_static.py: makes the static preview
 docs/           hero-image-prompts.md and other notes
 start.bat / start.command   double-click launchers

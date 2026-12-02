@@ -2,7 +2,7 @@
 
 The meeting leaned toward an abstract, artistic image of atoms (an atomic beam, swirls) rather than a technical diagram, and toward "UT-ifying a physics image" with burnt orange (#BF5700), not putting physics on a UT image. The logos would sit in a corner instead of being part of the image.
 
-The site already has three animated hero backgrounds in that spirit (**Atomic beam + laser**, **Swirling atoms**, **Abstract orbits**). Switch between them in Studio (`?view=studio`). To compare them against a generated still, upload the image in Studio under **Images → Hero image**.
+The site already has hero graphics drawn in code: three animations (atomic beam + laser, swirling atoms, abstract orbits) and two stills (electric field lines, and the cesium three-photon Rydberg ladder used by the default view). Each view uses one of them; see the views table in the README. To try a generated image instead, upload it in the admin (Site & Home Page → Home banner image) and set that view's `hero` to `'image'` in `frontend/js/app.js`.
 
 Every prompt below asks for **wide 16:9 or 21:9** framing and **open space on the left** so the headline text stays readable.
 

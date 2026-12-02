@@ -16,6 +16,16 @@
   --dark: #121212; --dark-ink: #f5f4f0; --hero-bg: #f2f0eb; --hero-ink: #121212; --hero-particle: #333333;
   --radius: 0px; --shadow: none; --nav-bg: rgba(251, 250, 247, .95); --nav-ink: #121212;
 }
+[data-theme="rydberg"] {
+  --bg: #0b111c; --surface: #111a28; --tint: #0e1623; --ink: #e7ecf3; --muted: #97a4b6; --line: #1f2b3d;
+  --dark: #070b13; --dark-ink: #e7ecf3; --hero-bg: #070b13; --hero-ink: #ffffff; --hero-particle: #c9d6ea;
+  --radius: 10px; --shadow: 0 14px 40px rgba(0, 0, 0, .35); --nav-bg: rgba(7, 11, 19, .82); --nav-ink: #e7ecf3;
+}
+[data-theme="field"] {
+  --bg: #ffffff; --surface: #ffffff; --tint: #f3f5f6; --ink: #1c2328; --muted: #5a6670; --line: #e1e6e9;
+  --dark: #333f48; --dark-ink: #eef2f4; --hero-bg: #333f48; --hero-ink: #ffffff; --hero-particle: #e9eef1;
+  --radius: 8px; --shadow: 0 6px 20px rgba(28, 35, 40, .06); --nav-bg: #ffffff; --nav-ink: #1c2328;
+}
 :root { --font: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; --head: var(--font); --pad: clamp(20px, 5vw, 96px); --band: 80px; }
 [data-font="serif"] { --head: "Source Serif 4", Georgia, serif; }
 [data-font="grotesk"] { --font: "Space Grotesk", system-ui, sans-serif; --head: "Space Grotesk", system-ui, sans-serif; }
@@ -95,6 +105,9 @@ img { max-width: 100%; }
 .hero-img { background-size: cover; background-position: center; }
 .hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, color-mix(in srgb, var(--hero-bg) 85%, transparent) 0%, color-mix(in srgb, var(--hero-bg) 30%, transparent) 55%, transparent 100%); pointer-events: none; }
 .hero .wrap { position: relative; z-index: 1; }
+/* Rydberg view: headline block sits mid-screen instead of on the bottom edge. */
+[data-theme="rydberg"] .hero { align-items: center; }
+[data-theme="rydberg"] .hero-inner { padding-block: 140px 110px; }
 .hero-inner { padding-block: 120px 88px; max-width: 900px; }
 .hero-kicker { font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; opacity: .8; margin: 0; }
 .hero h1 { font-size: clamp(2.6rem, 6vw, 5rem); margin: 14px 0 18px; font-weight: 800; }
@@ -278,12 +291,15 @@ dd { margin: 0; }
 @media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr; } .footer-note { text-align: left; } .footer-partners { justify-content: flex-start; } }
 
 /* ---------- preview view switcher ---------- */
-.view-switcher { position: fixed; left: 16px; bottom: 16px; z-index: 60; display: flex; align-items: center; gap: 2px; background: rgba(24, 30, 35, .94); color: #fff; font: 13px Inter, system-ui, sans-serif; padding: 5px 6px; border-radius: 999px; box-shadow: 0 8px 24px rgba(0, 0, 0, .3); }
-.view-switcher span { opacity: .65; padding: 0 8px; }
-.view-switcher a { color: #fff; text-decoration: none; padding: 6px 11px; border-radius: 999px; }
-.view-switcher a:hover { background: rgba(255, 255, 255, .12); }
-.view-switcher a.on { background: #bf5700; }
-.view-switcher a.admin { border: 1px solid rgba(255, 255, 255, .3); margin-left: 4px; }
-.view-switcher button { background: none; border: 0; color: #fff; opacity: .6; font-size: 16px; cursor: pointer; padding: 0 8px; }
-@media (max-width: 600px) { .view-switcher { left: 8px; right: 8px; overflow-x: auto; } }
+.view-switcher { position: fixed; left: 18px; bottom: 18px; z-index: 60; display: flex; align-items: center; gap: 4px;
+  background: #11171b; color: #fff; font: 500 14px Inter, system-ui, sans-serif; padding: 7px 8px 7px 14px; border-radius: 999px;
+  border: 1px solid rgba(248, 151, 31, .55); box-shadow: 0 0 0 4px rgba(191, 87, 0, .18), 0 12px 32px rgba(0, 0, 0, .4); }
+.view-switcher span { color: #f8971f; font-weight: 700; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; padding-right: 6px; }
+.view-switcher a { color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 999px; }
+.view-switcher a:hover { background: rgba(255, 255, 255, .14); }
+.view-switcher a.on { background: #bf5700; font-weight: 700; box-shadow: 0 2px 10px rgba(191, 87, 0, .5); }
+.view-switcher a.admin { border: 1px solid rgba(255, 255, 255, .35); margin-left: 6px; }
+.view-switcher button { background: none; border: 0; color: #fff; opacity: .6; font-size: 18px; cursor: pointer; padding: 0 8px; }
+.view-switcher button:hover { opacity: 1; }
+@media (max-width: 600px) { .view-switcher { left: 8px; right: 8px; overflow-x: auto; font-size: 13px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .rcard { transition: none; } }

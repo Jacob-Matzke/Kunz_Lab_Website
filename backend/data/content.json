@@ -256,6 +256,16 @@
   ],
   "research": [
     {
+      "details": "Rydberg atoms are atoms with a valence electron excited far from the nucleus, which makes them extraordinarily sensitive to electric fields. In the lab, we can do numerous read-out schemes to pick up signals from these atoms. Our collimated rubidium beam experiment utilizes the relatively low ionization field strengths of Rydberg atoms to do ionization detection as a readout method. With this we have already shown state of the art sensitivity in the Extremely Low Frequency (ELF) regime, and are working towards showing its great sensitivity in the RF/high frequency regime. \n\nWe also can using this method do state-selective ionization (SSI) to directly readout coherent populations of our atomic states. We have shown this to be very sensitive all the way up to the Terahertz regime, a region in the electromagnetic spectrum which has been historically hard to measure.\n\n",
+      "hasPage": true,
+      "id": "r1",
+      "image": "/shared/img/rydberg-atom.svg",
+      "pageIntro": "Every radio, radar and wireless link depends on measuring electric fields. Conventional antennas do this well, but their response depends on their size and shape, and they have to be calibrated against other instruments. Atoms offer a different route: every rubidium atom is identical, and its response to a field is set by constants of nature. An atom-based sensor is therefore self-calibrated and traceable to the SI by construction.\n\nRydberg atoms, whose outermost electron sits far from the nucleus, are the most field-sensitive atoms there are. Our group develops Rydberg sensors that span from nearly DC to the terahertz range, and asks how close to fundamental quantum limits they can operate.",
+      "shortTitle": "Quantum Sensing",
+      "summary": "Using highly excited atoms as broadband, quantum-limited radio receivers.",
+      "title": "Rydberg Atom Electric Field Sensing"
+    },
+    {
       "details": "Quantum sensing with warm atoms often requires a contained high purity vapor of the element. These vapor cells made of glass or sapphire are commercially available, but only in limited geometries. We are investigating different methods of creating these vapor cells so as to fit unique experimental parameters. ( I feel here like Nate was saying that maybe we don't mention HOPG so what else should I say?)\n\nBeyond just making cells by themselves, it is also of great interest to connect these atomic vapor cells to photonic chip scale devices. We are also investigating how best we can attach an atomic vapor cell and read out signal on a photonic integrated chip (PIC) platform.\n\n ",
       "hasPage": false,
       "id": "r3",
@@ -274,16 +284,6 @@
       "shortTitle": "ETPA",
       "summary": "Tests of quantum mechanics and the \"advantage\" to two photon absorption through entanglement.",
       "title": "Entangled Two-Photon Absorption"
-    },
-    {
-      "details": "Rydberg atoms are atoms with a valence electron excited far from the nucleus, which makes them extraordinarily sensitive to electric fields. In the lab, we can do numerous read-out schemes to pick up signals from these atoms. Our collimated rubidium beam experiment utilizes the relatively low ionization field strengths of Rydberg atoms to do ionization detection as a readout method. With this we have already shown state of the art sensitivity in the Extremely Low Frequency (ELF) regime, and are working towards showing its great sensitivity in the RF/high frequency regime. \n\nWe also can using this method do state-selective ionization (SSI) to directly readout coherent populations of our atomic states. We have shown this to be very sensitive all the way up to the Terahertz regime, a region in the electromagnetic spectrum which has been historically hard to measure.\n\n",
-      "hasPage": true,
-      "id": "r1",
-      "image": "/shared/img/rydberg-atom.svg",
-      "pageIntro": "Every radio, radar and wireless link depends on measuring electric fields. Conventional antennas do this well, but their response depends on their size and shape, and they have to be calibrated against other instruments. Atoms offer a different route: every rubidium atom is identical, and its response to a field is set by constants of nature. An atom-based sensor is therefore self-calibrated and traceable to the SI by construction.\n\nRydberg atoms, whose outermost electron sits far from the nucleus, are the most field-sensitive atoms there are. Our group develops Rydberg sensors that span from nearly DC to the terahertz range, and asks how close to fundamental quantum limits they can operate.",
-      "shortTitle": "Quantum Sensing",
-      "summary": "Using highly excited atoms as broadband, quantum-limited radio receivers.",
-      "title": "Rydberg Atom Electric Field Sensing"
     }
   ],
   "researchSections": [
@@ -313,7 +313,7 @@
     }
   ],
   "site": {
-    "about": "The Kunz Lab is an atomic, molecular and optical (AMO) physics group in the Center for Complex Quantum Systems at The University of Texas at Austin, led by Adjunct Professor Paul Kunz. The group is home to ARL South, the Austin-based quantum research team of the DEVCOM Army Research Laboratory, which Dr. Kunz founded at UT in 2021.\n\nOur lab is currently involved in a number of different projects related to quantum sensing. One effort is to use Rydberg atoms, or atoms with a highly excited valence electron, as broadband, sensitive SI tracible electric field sensors. Another effort is to learn how to custom fabricate vapor cells for atoms to optimize experimental parameters when doing sensing.\n\nOur lab is also involved in atomic precision measurement experiments, looking at the minimum sensitivity achievable by Rydberg sensors in the low frequency regime and the high frequency or Terahertz regime. We are also investigating the entangled two-photon absorption in rubidium to settle a highly debated topic about quantum enhancement at low power. ",
+    "about": "The Kunz Lab is an atomic, molecular and optical (AMO) physics group in the Center for Complex Quantum Systems at The University of Texas at Austin, led by Adjunct Professor Paul Kunz. The group is home to ARL South, the Austin-based quantum research team of the DEVCOM Army Research Laboratory, which Dr. Kunz founded at UT in 2021.",
     "aboutTitle": "About the Lab",
     "arlLogo": "/shared/img/logos/arl.png",
     "department": "Center for Complex Quantum Systems, Department of Physics",
@@ -328,6 +328,7 @@
     "university": "The University of Texas at Austin",
     "utLogo": "/shared/img/logos/ut-texas.png",
     "utLogoDark": "",
-    "arlLogoDark": "/shared/img/logos/arl-white.png"
+    "arlLogoDark": "/shared/img/logos/arl-white.png",
+    "defaultView": "rydberg"
   }
 }

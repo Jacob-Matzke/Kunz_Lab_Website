@@ -4,14 +4,24 @@
  *   #/research             research overview          #/research/<id>   full topic page
  *   #/people  #/publications  #/connections (feature flag)  #/internal
  *
- * Views are presets of display options (see VIEWS). Pick one with ?view=modern|narrative|minimal,
- * or ?view=studio to mix options and swap images live (studio.js).
+ * Views are presets of display options (see VIEWS). Pick one with ?view=rydberg|field|modern|narrative|minimal.
+ * The default comes from content.site.defaultView (falls back to rydberg).
  */
 (function () {
   const R = window.LabRender;
   const el = R.el;
 
   const VIEWS = {
+    // Built around the cesium three-photon Rydberg ladder graphic: deep navy, editorial headings.
+    rydberg: {
+      label: 'Rydberg', theme: 'rydberg', font: 'serif', accent: '#ee8a3c', hero: 'levels', heroHeight: 'full',
+      logos: 'corner', researchLayout: 'row', peopleLayout: 'tree', pubThumbs: true, density: 'compact', navStyle: 'glass',
+    },
+    // Built around the electric-field-lines graphic: UT charcoal hero, clean light pages.
+    field: {
+      label: 'Field', theme: 'field', font: 'inter', accent: '#bf5700', hero: 'field', heroHeight: 'tall',
+      logos: 'corner', researchLayout: 'stack', peopleLayout: 'grid', pubThumbs: true, density: 'compact', navStyle: 'solid',
+    },
     modern: {
       label: 'Modern', theme: 'modern', font: 'inter', accent: '#bf5700', hero: 'beam', heroHeight: 'tall',
       logos: 'corner', researchLayout: 'row', peopleLayout: 'tree', pubThumbs: true, density: 'compact', navStyle: 'glass',
@@ -29,7 +39,8 @@
   const GROUP_ORDER = ['Principal Investigator', 'Postdoctoral Researchers', 'Graduate Students',
     'Undergraduate Researchers', 'Staff', 'Past Members'];
 
-  const state = { content: null, view: null, viewKey: 'modern', overrides: {}, staticMode: false, stopHero: null };
+  const DEFAULT_VIEW = 'rydberg';
+  const state = { content: null, view: null, viewKey: DEFAULT_VIEW, staticMode: false, stopHero: null };
 
   // ---------- data ----------
   async function loadContent() {
@@ -43,9 +54,8 @@
     return r.json();
   }
 
-  // Studio image overrides win over content images.
-  const img = (key, fallback) => R.url(state.overrides[key] || fallback);
-  const newsOn = () => (state.view.showNews === undefined ? !!state.content.site.featureNews : state.view.showNews);
+  const img = (_key, src) => R.url(src);
+  const newsOn = () => !!state.content.site.featureNews;
   const areaPages = () => (state.content.research || []).filter((r) => r.hasPage);
 
   // ---------- shared bits ----------
@@ -55,13 +65,11 @@
     kicker ? el('span', { class: 'kicker' }, kicker) : null, el('h2', {}, title), extra || null);
 
   // Pick the light-on-dark version of a logo when it sits on a dark background.
-  // Studio uploads (overrides) replace both versions.
-  function logoSrc(overrideKey, obj, key, onDark) {
-    if (state.overrides[overrideKey]) return R.url(state.overrides[overrideKey]);
+  function logoSrc(_key, obj, key, onDark) {
     return R.url((onDark && obj[key + 'Dark']) || obj[key]);
   }
   const heroIsDark = () => state.view.theme !== 'minimal' || state.view.hero === 'image';
-  const pageIsDark = () => state.view.theme === 'narrative';
+  const pageIsDark = () => state.view.theme === 'narrative' || state.view.theme === 'rydberg';
 
   function logoBadge(src, text) {
     return src ? el('img', { class: 'logo-img', src, alt: text }) : el('span', { class: 'logo-text' }, text);
@@ -434,9 +442,8 @@
   function viewSwitcher() {
     const go = (k) => (e) => { e.preventDefault(); location.href = '?view=' + k + location.hash; };
     const bar = el('div', { class: 'view-switcher', role: 'navigation', 'aria-label': 'Preview views' },
-      el('span', {}, 'View'),
+      el('span', {}, 'Preview view'),
       Object.entries(VIEWS).map(([k, v]) => el('a', { href: '?view=' + k, onclick: go(k), class: k === state.viewKey ? 'on' : null }, v.label)),
-      el('a', { href: '?view=studio', onclick: go('studio'), class: state.viewKey === 'studio' ? 'on studio' : 'studio' }, 'Studio ✦'),
       state.staticMode ? null : el('a', { href: 'admin/', class: 'admin' }, 'Admin'),
       el('button', { type: 'button', 'aria-label': 'Hide view switcher', onclick: () => bar.remove() }, '×'));
     document.body.append(bar);
@@ -448,10 +455,9 @@
       return;
     }
     state.content.site = state.content.site || {};
-    const key = new URLSearchParams(location.search).get('view') || state.content.site.defaultView || 'modern';
-    state.viewKey = key === 'studio' ? 'studio' : (VIEWS[key] ? key : 'modern');
-    state.view = { ...VIEWS[state.viewKey === 'studio' ? 'modern' : state.viewKey] };
-    if (state.viewKey === 'studio' && window.LabStudio) window.LabStudio.init(state);
+    const key = new URLSearchParams(location.search).get('view') || state.content.site.defaultView || DEFAULT_VIEW;
+    state.viewKey = VIEWS[key] ? key : DEFAULT_VIEW;
+    state.view = { ...VIEWS[state.viewKey] };
     window.addEventListener('hashchange', route);
     rerender();
     viewSwitcher();

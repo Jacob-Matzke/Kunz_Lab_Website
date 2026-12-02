@@ -44,7 +44,7 @@
         { key: 'about', label: 'About text', type: 'textarea', rows: 7, hint: 'Leave a blank line between paragraphs.' },
         { key: 'footerText', label: 'Footer note' },
         { key: 'featureNews', label: 'Show the "Connections / News" tab (feature flag)', type: 'checkbox' },
-        { key: 'defaultView', label: 'Default view', type: 'select', options: ['modern', 'narrative', 'minimal'] },
+        { key: 'defaultView', label: 'Default view', type: 'select', options: ['rydberg', 'field', 'modern', 'narrative', 'minimal'] },
       ],
     },
     {
