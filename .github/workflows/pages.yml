@@ -1,5 +1,8 @@
 # Publishes a read-only preview of the site to GitHub Pages on every push to main.
 # One-time setup: repo Settings > Pages > Source: "GitHub Actions".
+#
+# Keep upload-pages-artifact and deploy-pages on matching current majors: older
+# deploy-pages can't see artifacts made by newer upload actions ("Found 0 artifact(s)").
 name: Deploy preview to GitHub Pages
 
 on:
@@ -14,23 +17,28 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python tools/build_static.py
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
   deploy:
+    needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: python tools/build_static.py
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
